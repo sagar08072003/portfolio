@@ -5,7 +5,7 @@
   if (!calm) document.documentElement.classList.add('move');
 
   /* Portrait: every figure below is stated on this page or in Hindalco's published results */
-  const figures = '790 2117 20 10 4 5 7 15 24410 10250 274944 38097 13391 2024 2026 2027 '.replaceAll(' ', '');
+  const figures = '790 2117 110 20 10 4 5 7 15 24410 10250 274944 38097 13391 2024 2026 2027 '.replaceAll(' ', '');
   const box = document.querySelector('.portrait'), canvas = box.querySelector('canvas'), pen = canvas.getContext('2d');
   const { cols, rows, light } = PORTRAIT;
   let done = calm ? 1 : 0;
