@@ -190,4 +190,3 @@ footer h2{font-size:clamp(3rem,9vw,8.4rem);font-variation-settings:var(--tight);
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .nb{white-space:nowrap}
-.why{margin-top:2.2em;font-size:1rem;max-width:38em}
